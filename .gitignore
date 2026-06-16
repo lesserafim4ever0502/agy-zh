@@ -1,0 +1,8 @@
+# Ignore backup files
+*.bak
+CHANGELOG.md.bak
+find_phrases.js.bak
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
