@@ -1,5 +1,5 @@
 // ============================================================
-// Antigravity IDE 汉化脚本 - 高性能优化版
+// Antigravity Desktop 汉化脚本 - 高性能优化版
 // ============================================================
 
 // Catch unhandled errors and log to disk
@@ -61,7 +61,7 @@ const dict = new Map([
   ["Open", "打开"],
 
   // Main Layout
-  ["Antigravity Ide", "Antigravity IDE"],
+  ["Antigravity Ide", "Antigravity Desktop"],
   ["File", "文件"],
   ["View", "视图"],
   ["Window", "窗口"],
@@ -230,9 +230,9 @@ const dict = new Map([
   // Account & General Settings
   ["Manage your plan, credentials, and general preferences.", "管理您的订阅计划、凭据和常规偏好设置。"],
   ["Enable Telemetry", "启用遥测"],
-  ["When toggled on, Antigravity Ide collects usage data to help Google enhance performance and features.", "启用后，Antigravity IDE 将收集使用数据，以帮助 Google 提升性能和功能。"],
+  ["When toggled on, Antigravity Ide collects usage data to help Google enhance performance and features.", "启用后，Antigravity Desktop 将收集使用数据，以帮助 Google 提升性能和功能。"],
   ["Marketing Emails", "营销邮件"],
-  ["Receive product updates, tips, and promotions from Google Antigravity Ide via email.", "通过电子邮件接收来自 Google Antigravity IDE 的产品更新、提示和促销信息。"],
+  ["Receive product updates, tips, and promotions from Google Antigravity Ide via email.", "通过电子邮件接收来自 Google Antigravity Desktop 的产品更新、提示和促销信息。"],
   ["Your Plan:", "当前计划："],
   ["Your Plan: Google AI Pro", "当前计划：Google AI Pro"],
   ["You can upgrade to a Google AI Ultra plan to receive higher rate limits.", "您可以升级到 Google AI Ultra 计划以获得更高的速率限制。"],
@@ -279,9 +279,9 @@ const dict = new Map([
   // Marketplace Settings
   ["Marketplace", "插件市场"],
   ["Marketplace Item URL", "插件市场商品 URL"],
-  ["Changes the base URL on each extension page. You must restart Antigravity Ide to use the new marketplace after changing this value.", "修改每个扩展页面的基础 URL。更改此值后，您必须重启 Antigravity IDE 才能使用新的插件市场。"],
+  ["Changes the base URL on each extension page. You must restart Antigravity Ide to use the new marketplace after changing this value.", "修改每个扩展页面的基础 URL。更改此值后，您必须重启 Antigravity Desktop 才能使用新的插件市场。"],
   ["Marketplace Gallery URL", "插件市场中心 URL"],
-  ["Changes the base URL for marketplace search results. You must restart Antigravity Ide to use the new marketplace after changing this value.", "修改插件市场搜索结果的基础 URL。更改此值后，您必须重启 Antigravity IDE 才能使用新的插件市场。"],
+  ["Changes the base URL for marketplace search results. You must restart Antigravity Ide to use the new marketplace after changing this value.", "修改插件市场搜索结果的基础 URL。更改此值后，您必须重启 Antigravity Desktop 才能使用新的插件市场。"],
 
   // Browser Settings
   ["Configure the browser subagent. It requires", "配置浏览器子智能体。它需要"],
@@ -383,7 +383,7 @@ const dict = new Map([
   ["Refresh quota and credits data", "刷新配额和点数数据"],
   ["Model Credits", "模型点数"],
   ["Enable AI Credit Overages", "启用 AI 超额度使用"],
-  ["When toggled on, Antigravity Ide will use your AI credits to fulfill model requests once you're out of model quota. Antigravity Ide will always use your model quota first before using AI credits.", "启用后，当您的模型配额用尽时，Antigravity IDE 将使用您的 AI 点数来满足模型请求。Antigravity IDE 总是会先使用您的模型配额。"],
+  ["When toggled on, Antigravity Ide will use your AI credits to fulfill model requests once you're out of model quota. Antigravity Ide will always use your model quota first before using AI credits.", "启用后，当您的模型配额用尽时，Antigravity Desktop 将使用您的 AI 点数来满足模型请求。Antigravity Desktop 总是会先使用您的模型配额。"],
   ["Model Quota", "模型配额"],
   ["Plan", "订阅计划"],
   ["Weekly Limit", "每周限制"],

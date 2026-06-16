@@ -1,11 +1,11 @@
 # ============================================================
-# Antigravity IDE 汉化补丁一键安装脚本 (Windows PowerShell)
+# Antigravity Desktop 汉化补丁一键安装脚本 (Windows PowerShell)
 # ============================================================
 
 $ErrorActionPreference = "Stop"
 
 Write-Host "============================================================" -ForegroundColor Cyan
-Write-Host "         Antigravity IDE 汉化补丁自动安装程序" -ForegroundColor Cyan
+Write-Host "         Antigravity Desktop 汉化补丁自动安装程序" -ForegroundColor Cyan
 Write-Host "============================================================" -ForegroundColor Cyan
 Write-Host "本脚本将自动替换主进程包并部署前端汉化资源。" -ForegroundColor Yellow
 Write-Host ""
@@ -16,7 +16,7 @@ $ResourcesPath = Join-Path $InstallPath "resources"
 
 if (-not (Test-Path $ResourcesPath)) {
     Write-Host "[错误] 未能找到 Antigravity 的安装目录！" -ForegroundColor Red
-    Write-Host "请确认您已安装 Antigravity IDE，且安装在默认路径：" -ForegroundColor Red
+    Write-Host "请确认您已安装 Antigravity Desktop，且安装在默认路径：" -ForegroundColor Red
     Write-Host "  $InstallPath" -ForegroundColor Red
     Write-Host ""
     Read-Host "按回车键退出..."
@@ -46,7 +46,7 @@ if (-not (Test-Path $PatchAsar)) {
 }
 
 # 3. 退出软件进程以解除文件占用
-Write-Host "[2/5] 正在检测并关闭正在运行的 Antigravity IDE..." -ForegroundColor Green
+Write-Host "[2/5] 正在检测并关闭正在运行的 Antigravity Desktop..." -ForegroundColor Green
 $Processes = Get-Process -Name "antigravity" -ErrorAction SilentlyContinue
 if ($Processes) {
     Write-Host "  检测到正在运行的进程，正在强制关闭..." -ForegroundColor Yellow
@@ -121,6 +121,6 @@ Write-Host ""
 Write-Host "============================================================" -ForegroundColor Green
 Write-Host "                🎉 汉化补丁安装完成！" -ForegroundColor Green
 Write-Host "============================================================" -ForegroundColor Green
-Write-Host "您现在可以重新打开 Antigravity IDE，开始中文之旅了。" -ForegroundColor Yellow
+Write-Host "您现在可以重新打开 Antigravity Desktop，开始中文之旅了。" -ForegroundColor Yellow
 Write-Host ""
 Read-Host "按回车键退出..."

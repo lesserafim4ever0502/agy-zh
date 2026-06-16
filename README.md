@@ -1,6 +1,6 @@
-# Antigravity IDE 汉化补丁 (agy-zh)
+# Antigravity Desktop 汉化补丁 (agy-zh)
 
-一个专为 Google 推出的 Electron 桌面级 AI 编辑器 **Antigravity IDE** 开发的无损中文汉化补丁。
+一个专为 Google 推出的 Electron 桌面级 AI 编辑器 **Antigravity Desktop** 开发的无损中文汉化补丁。
 
 本补丁采用**静态拦截 + 动态文本猴子补丁**的技术，在不破坏软件原有逻辑、不引起 React 状态树白屏崩溃的前提下，实现了对应用的高性能、全方位汉化。
 
@@ -27,10 +27,10 @@
 2. 解压后，请确保 `install.ps1` 脚本与 `app.asar`、`ui` 文件夹处于同一目录中。
 3. **右键**点击 `install.ps1` 文件，选择 **「使用 PowerShell 运行」**。
 4. 脚本会自动：
-   - 自动检测并关闭运行中的 Antigravity IDE。
+   - 自动检测并关闭运行中的 Antigravity Desktop。
    - 自动备份您原版的 `app.asar` 为 `app.asar.bak`。
    - 自动替换最新的主进程包，并部署汉化静态资源。
-5. 部署完成后，重新启动 Antigravity IDE 即可。
+5. 部署完成后，重新启动 Antigravity Desktop 即可。
 
 ---
 
